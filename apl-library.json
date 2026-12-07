@@ -2,7 +2,7 @@
   "name": "fontmath",
   "package": "fontMath",
   "version": "1.0.0",
-  "title": "مكتبة fontmath — مكتبة fontMath للغة APL للغة APL",
+  "title": "مكتبة fontmath للغة APL",
   "description": "مكتبة fontMath للغة APL. كلمات عربية للغة APL تلف حزمة fontMath.",
   "entry": "fontmath_funcs.py",
   "license": "PSF-2.0",
