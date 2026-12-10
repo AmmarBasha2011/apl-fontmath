@@ -1,20 +1,20 @@
 {
-  "name": "fontmath",
-  "package": "fontMath",
-  "version": "1.0.0",
-  "title": "مكتبة fontmath للغة APL",
-  "description": "مكتبة fontMath للغة APL. كلمات عربية للغة APL تلف حزمة fontMath.",
-  "entry": "fontmath_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fontMath"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fontmath"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fontmath"
+ "name": "fontmath",
+ "package": "fontMath",
+ "version": "1.0.0",
+ "title": "مكتبة fontmath للغة APL",
+ "description": "عمليات حسابية على بيانات الخطوط بأسماء عربية: تحويلات القيم وتنبيهاتها.",
+ "entry": "fontmath_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fontMath"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fontmath"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fontmath"
 }
